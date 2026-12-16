@@ -9,6 +9,7 @@
 - [values-relations.md](values-relations.md) 価値観、強み、人との関わり
 - [study-work-tech.md](study-work-tech.md) 学び、仕事、技術
 - [daily-voice.md](daily-voice.md) 好み、生活、話し方
+- [analysis.pdf](analysis.pdf) どういう人かの分析と、これからの過ごし方
 - [report.pdf](report.pdf) 出典付きのレポート
 - [supplement.pdf](supplement.pdf) 詳細年表とリンク集
 
